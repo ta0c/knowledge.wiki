@@ -1,1 +1,5 @@
-Welcome to the knowledge wiki!
+### Sublime Text Setting
+```
+"tab_size": 2,
+"translate_tabs_to_spaces": true,
+```
