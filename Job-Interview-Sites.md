@@ -1,2 +1,2 @@
-* [LeetCode](http://www.leetcode.com)
-* [HackerRank](http://www.hackerrank.com)
+* [Leet Code](https://www.leetcode.com)
+* [Hacker Rank](https://www.hackerrank.com)
