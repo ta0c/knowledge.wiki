@@ -1,1 +1,1 @@
-[Github Wiki Formatting Help](https://help.github.com/en/categories/writing-on-github)
+:white_circle: [Github Wiki Formatting Help](https://help.github.com/en/categories/writing-on-github) :white_circle: [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
