@@ -1,1 +1,1 @@
-[Github Wiki Formatting](https://help.github.com/en/categories/writing-on-github)
+[Github Wiki Formatting Help](https://help.github.com/en/categories/writing-on-github)
