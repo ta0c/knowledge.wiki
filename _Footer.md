@@ -1,1 +1,1 @@
-Footer
+[Github Wiki Formatting](https://help.github.com/en/categories/writing-on-github)
