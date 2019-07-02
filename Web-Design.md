@@ -9,7 +9,7 @@ Animated Text
 * [Animate Your Text into GIF / SVG](https://loading.io/animation/text/)
 
 Templates
-* 
+* [Bootstrap Templates](https://startbootstrap.com/templates/)
 
 Inspirations
 * [Solar CSSystem ](https://codepen.io/robdimarzo/full/LMOLer)
